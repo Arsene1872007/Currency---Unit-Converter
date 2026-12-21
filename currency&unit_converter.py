@@ -1,15 +1,15 @@
 
-def currency(choice,num):
-    if choice=="1":
+def currency(conversion,num):
+    if conversion=="1":
         #EUR-USD
         return num*1.05
-    elif choice=="2":
+    elif conversion=="2":
         #USD-EUR
         return num/1.05
-    elif choice=="3":
+    elif conversion=="3":
         #EUR-GBP
         return num*0.83
-    elif choice=="4":
+    elif conversion=="4":
         #GBP-EUR
         return num/0.83
 
@@ -19,15 +19,21 @@ def currency(choice,num):
 
     
     
+def temperature(conversion,num):
+    #celsius to fahrenheit
+    if conversion=="1":
+        return ((num*(9/5))+32)
+    #fahrenheit to celsius
+    elif conversion=="2":
+        return ((num-32)*(5/9))
+    
+    else:
+        return "wrong choice"
+        
     
     
-def temperature():
-    
-    
-    
+def Distance(conversion,num):
 
-def Distance():
-    
     
     
     
