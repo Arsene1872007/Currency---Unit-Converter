@@ -33,7 +33,16 @@ def temperature(conversion,num):
     
     
 def Distance(conversion,num):
-
+    #kilometres-miles
+    if conversion=="1":
+        return (num/1.609344)
+    #miles-kilometres
+    elif conversion=="2":
+        return (num*1.609344)
+    else:
+        return "wrong choice"
+    
+    
     
     
     
